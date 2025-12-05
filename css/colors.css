@@ -1,0 +1,46 @@
+:root {
+    --cor1: #217ea7;
+ 
+}
+
+body {
+    background-color: var(--cor1);
+}
+
+.color {
+    background-color: red;
+}
+
+
+
+.btn {
+    background-color: white;
+    border:  red;
+    color: black;
+}
+
+.btn:hover {
+    background-color: #0e3343;
+    color:white
+}
+
+.card1, .card2, .card3, .card4, .card5, .card6, .card7, .card8 {
+    background-color: black;
+    color: white;
+}
+
+.btn-primary {
+    text-align: center;
+    margin-left: 100px;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    margin-bottom: -20px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
